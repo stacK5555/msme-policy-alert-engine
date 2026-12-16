@@ -34,7 +34,7 @@ def load_seen_ids():
 
 def save_seen_ids(seen_ids):
     with open(SEEN_FILE, "w", encoding="utf-8") as f:
-        json.dump(list(seen_ids)[-500:], f, indent=2)
+        json.dump(list(seen_ids)[-300:], f, indent=2)
 
 def clean_html(raw_html):
     if not raw_html:
